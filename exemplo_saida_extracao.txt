@@ -1,0 +1,70 @@
+EXEMPLO DE SAÍDA DO NOVO SISTEMA DE EXTRAÇÃO
+===========================================
+
+Este arquivo demonstra como ficará o formato do arquivo extracted_paragraphs.txt
+com a nova implementação que extrai TODAS as ocorrências do termo buscado.
+
+[2025-12-09 16:30:00] Termo: 00.027.619/0001-90
+Data da Publicação: 09/12/2024
+Arquivo: 2024-12-09_DIO_CAMPINAS_2024_12_09_EDICAO_1234.pdf
+Total de ocorrências neste PDF: 3
+============================================================
+
+OCORRÊNCIA 1/3 (EDITAL)
+Texto encontrado: 00.027.619/0001-90
+Parágrafo completo:
+EDITAL DE LICITAÇÃO 001/2024
+A empresa CONSTRUTORA ABC LTDA, CNPJ 00.027.619/0001-90, está convocada para participar do processo licitatório para construção da nova praça central. A referida empresa deve apresentar sua proposta até o dia 15/12/2024.
+EDITAL DE CHAMAMENTO
+
+OCORRÊNCIA 2/3 (EDITAL)
+Texto encontrado: 00.027.619/0001-90
+Parágrafo completo:
+EDITAL DE CONVOCAÇÃO
+Outras empresas também foram convocadas, mas o CNPJ 00.027.619/0001-90 é o principal interessado neste processo de licitação para reforma da avenida principal.
+EDITAL DE NOTIFICAÇÃO
+
+OCORRÊNCIA 3/3 (CONTEXTO)
+Texto encontrado: 00.027.619/0001-90
+Parágrafo completo:
+O documento 00.027.619/0001-90 deve ser protocolado no setor de licitações junto com a documentação completa da empresa. O prazo para entrega é até o dia 20/12/2024.
+
+
+[2025-12-09 16:35:00] Termo: 00.027.619/0001-90
+Data da Publicação: 08/12/2024
+Arquivo: 2024-12-08_DIO_CAMPINAS_2024_12_08_EDICAO_5678.pdf
+Total de ocorrências neste PDF: 1
+============================================================
+
+OCORRÊNCIA 1/1 (CONTEXTO)
+Texto encontrado: 00.027.619/0001-90
+Parágrafo completo:
+A empresa com CNPJ 00.027.619/0001-90 foi habilitada no processo de credenciamento para prestação de serviços de manutenção predial. URL: https://portal-api.campinas.sp.gov.br/diariooficial/2024/12/diario_08_12_2024.pdf
+
+
+[2025-12-09 16:40:00] Termo: 00.027.619/0001-90
+Data da Publicação: 05/12/2024
+Arquivo: 2024-12-05_DIO_CAMPINAS_2024_12_05_EDICAO_9012.pdf
+Total de ocorrências neste PDF: 2
+============================================================
+
+OCORRÊNCIA 1/2 (EDITAL)
+Texto encontrado: 00.027.619/0001-90
+Parágrafo completo:
+EDITAL DE CONCESSÃO
+O CNPJ 00.027.619/0001-90 foi contemplado com a concessão do espaço público para instalação de quiosque de alimentação no parque municipal.
+EDITAL DE NOTIFICAÇÃO
+
+OCORRÊNCIA 2/2 (EDITAL)
+Texto encontrado: 00.027.619/0001-90
+Parágrafo completo:
+EDITAL DE REVISÃO
+Fica revogada a concessão anterior ao CNPJ 00.027.619/0001-90 devido ao não cumprimento das cláusulas contratuais estabelecidas no edital de concessão.
+EDITAL DE CANCELAMENTO
+
+
+RESUMO FINAL:
+- Total de PDFs processados: 3
+- PDFs com termo encontrado: 3
+- Total de ocorrências do termo: 6
+- Arquivo com todas as ocorrências: logs/extracted_paragraphs.txt
